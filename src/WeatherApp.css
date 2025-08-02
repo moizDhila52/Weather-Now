@@ -1,0 +1,19 @@
+.app-container {
+    margin-top: -2rem;
+    margin-left: 16.5rem;
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  align-items:center;
+  justify-content: center;
+  padding: 40px 20px;
+  min-height: 100vh;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #ffffff;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+}
